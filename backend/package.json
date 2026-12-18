@@ -1,0 +1,35 @@
+﻿{
+  "name": "online-ebook-backend",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "scripts": {
+    "dev": "nodemon src/server.js",
+    "start": "node src/server.js",
+    "check:syntax": "node scripts/check-syntax.js",
+    "test:production": "node --test --test-isolation=none scripts/production.test.js",
+    "migrate:book-identifiers": "node scripts/migrate-book-identifiers.js",
+    "migrate:role-accounts": "node scripts/migrate-role-accounts.js",
+    "assign:librarian": "node scripts/assign-librarian.js",
+    "test:phase6": "node scripts/phase6-smoke.js",
+    "test:phase7": "node scripts/phase7-smoke.js",
+    "test:phase8": "node scripts/phase8-smoke.js",
+    "test:phase9": "node scripts/phase9-security-smoke.js",
+    "test:book-workflow": "node scripts/book-workflow-smoke.js"
+  },
+  "dependencies": {
+    "bcryptjs": "latest",
+    "cloudinary": "latest",
+    "cors": "latest",
+    "dotenv": "latest",
+    "express": "latest",
+    "express-rate-limit": "latest",
+    "helmet": "latest",
+    "jsonwebtoken": "latest",
+    "mongoose": "latest",
+    "multer": "latest"
+  },
+  "devDependencies": {
+    "nodemon": "latest"
+  }
+}
